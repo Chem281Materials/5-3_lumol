@@ -16,6 +16,8 @@ At very small internuclear separations, the first (positive) term dominates, and
 By far, the most common variation of the Mie potential is the Lennard-Jones potential, for which $n=12$ and $m=6$.
 Lumol has implementations of both the Lennard-Jones potential and the more general Mie potential.
 
+The Lumol documentation is available [here](https://lumol-org.github.io/lumol/latest/index.html).
+
 ## Task 1: Implement the 9-6 Potential
 
 Another potential that has sometimes been used in the context of molecular dynamics is the 9-6 potential (that is, the Mie potential with $n=9$ and $m=6$).
