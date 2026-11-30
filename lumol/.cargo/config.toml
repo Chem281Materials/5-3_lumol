@@ -1,0 +1,4 @@
+[env]
+# chemfiles-sys 0.10.41 bundles CMakeLists.txt files declaring cmake_minimum_required < 3.5,
+# which CMake >= 4.0 rejects unless this policy floor is set.
+CMAKE_POLICY_VERSION_MINIMUM = "3.5"
