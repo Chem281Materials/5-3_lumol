@@ -17,6 +17,15 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Get CMake version
+        run: |
+          cmake --version
+
+      - name: Build the code
+        run: |
+          cd lumol
+          cargo build
+
       - name: Test the code
         run: |
           cd lumol
