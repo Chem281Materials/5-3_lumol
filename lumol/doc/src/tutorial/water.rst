@@ -18,7 +18,7 @@ You will need three input files for this simulation:
 .. only:: latex
 
     You can download these files at the following URL:
-    `<https://lumol.org/lumol/latest/book/_downloads/water.zip>`_.
+    `<https://lumol-org.github.io/lumol/latest/book/_downloads/water.zip>`_.
 
 As usual, you can run the simulation with ``lumol water.toml``. The simulation
 should finish in a few minutes.

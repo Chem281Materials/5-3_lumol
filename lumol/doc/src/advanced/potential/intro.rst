@@ -13,11 +13,11 @@ options to further specialise a ``Potential`` are
 -  `AnglePotential`_ for covalent angles interactions;
 -  `DihedralPotential`_ for covalent dihedral angles interactions.
 
-.. _Potential: http://lumol.org/lumol/latest/lumol_core/energy/trait.Potential.html
-.. _PairPotential: http://lumol.org/lumol/latest/lumol_core/energy/trait.PairPotential.html
-.. _BondPotential: http://lumol.org/lumol/latest/lumol_core/energy/trait.BondPotential.html
-.. _AnglePotential: http://lumol.org/lumol/latest/lumol_core/energy/trait.AnglePotential.html
-.. _DihedralPotential: http://lumol.org/lumol/latest/lumol_core/energy/trait.DihedralPotential.html
+.. _Potential: http://lumol-org.github.io/lumol/latest/lumol_core/energy/trait.Potential.html
+.. _PairPotential: http://llumol-org.github.io/lumol/latest/lumol_core/energy/trait.PairPotential.html
+.. _BondPotential: http://lumol-org.github.io/lumol/latest/lumol_core/energy/trait.BondPotential.html
+.. _AnglePotential: http://lumol-org.github.io/lumol/latest/lumol_core/energy/trait.AnglePotential.html
+.. _DihedralPotential: http://lumol-org.github.io/lumol/latest/lumol_core/energy/trait.DihedralPotential.html
 
 For our Mie potential implementation, we will have to implement both the
 ``Potential`` as well as the ``PairPotential`` traits. If we wanted to implement

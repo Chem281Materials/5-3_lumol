@@ -17,7 +17,7 @@ For this simulation, you will need the following files:
 .. only:: latex
 
     You can download both files at the following URL:
-    `<https://lumol.org/lumol/latest/book/_downloads/argon.zip>`_.
+    `<https://lumol-org.github.io/lumol/latest/book/_downloads/argon.zip>`_.
 
 After extracting the archive, you can run the simulation with ``lumol
 argon.toml``.  The simulation should complete in a few seconds and produce two

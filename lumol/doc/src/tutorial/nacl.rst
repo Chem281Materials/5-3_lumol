@@ -22,7 +22,7 @@ For this simulation, you will need the following files:
 .. only:: latex
 
     You can download both files at the following URL:
-    `<https://lumol.org/lumol/latest/book/_downloads/nacl.zip>`_.
+    `<https://lumol-org.github.io/lumol/latest/book/_downloads/nacl.zip>`_.
 
 Again, you can run the simulation which should complete in a minute with ``lumol
 nacl.toml``. This will perform a molecular dynamics simulation of a NaCl crystal
